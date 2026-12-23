@@ -26,7 +26,7 @@ public class Ejemplo021 {
         arreglo1[0][2] = 1000;
         arreglo1[0][1] = 10;
         arreglo1[0][3] = 20;
-        arreglo1[0][4] = 30;
+        arreglo1[0][0] = 30;
                                   
           
         for (int fila = 0; fila < arreglo1.length; fila++) {
