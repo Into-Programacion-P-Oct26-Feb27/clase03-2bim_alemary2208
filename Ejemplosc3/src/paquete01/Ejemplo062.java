@@ -31,6 +31,12 @@ public class Ejemplo062 {
                 sumaIndices = fila + col;
                 
                 if (sumaIndices %2 == 0 && sumaIndices >0){
+                    /*
+                    la condicion nos esta diciendo que la variable "sumaIndices"
+                    dividido para 2 debe ser igual a 0 porque asi se sabe si el valor delindice es par 
+                    o impar y ademas la condicion tambien nos dice que el valor
+                    del inide debe ser diferente a 0
+                    */
                     suma = suma + valor;
                 }
                 
