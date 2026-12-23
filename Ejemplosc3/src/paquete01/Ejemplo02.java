@@ -36,3 +36,7 @@ public class Ejemplo02 {
     }
     
 }
+/*
+el .length sirve para poner el numero de filas en un arreglo 
+bidimensional
+*/
